@@ -93,4 +93,18 @@ This investigation constitutes a practical exploration of metacreativity: the ex
 
 *Human-AI Collaborative Research*
 
+## License and Attribution
+
+The original research materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent that the licensor holds the applicable rights.
+
+Sharing, reproduction, translation, and adaptation are permitted, including for commercial purposes, subject to the license conditions.
+
+### Recommended Attribution
+
+Antonio Belisario & Natasha (AI Research and Editorial Collaborator). (2026). *A Practical Solution to the Ctrl+P Printing Problem in ChatGPT*. Independent Human-AI Collaborative Research.
+
+https://github.com/antoniobelisario/chatgpt-ctrl-p-printing-solution
+
+See the [LICENSE](LICENSE) file for the complete legal text.
+
 December 2026

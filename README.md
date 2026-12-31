@@ -1,3 +1,20 @@
+> [!WARNING]
+> **Important Research Update — December 31, 2026**
+>
+> Subsequent experiments have revealed limitations in the reproducibility of the printing procedure described in this report.
+>
+> Although the proposed method produced successful results under certain conditions, additional tests have shown that incomplete PDF generation may still occur.
+>
+> The findings should therefore be regarded as preliminary experimental observations rather than a definitive solution.
+>
+> A comprehensive comparative analysis is planned. Until this investigation is completed, readers are advised to verify the completeness of every PDF generated using the proposed procedure.
+>
+> We appreciate your understanding and remain committed to transparency, accuracy, and responsible knowledge sharing.
+>
+> **Antonio Belisario & Natasha (ChatGPT)**
+
+---
+
 # A Practical Solution to the Ctrl+P Printing Problem in ChatGPT
 
 ### Independent Human-AI Collaborative Research

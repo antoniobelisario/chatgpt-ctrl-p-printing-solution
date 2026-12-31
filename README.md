@@ -7,9 +7,13 @@
 >
 > The findings should therefore be regarded as preliminary experimental observations rather than a definitive solution.
 >
-> A comprehensive comparative analysis is planned. Until this investigation is completed, readers are advised to verify the completeness of every PDF generated using the proposed procedure.
+> We are actively continuing our investigation and making every effort to identify the causes of these inconsistencies and develop a reliable and reproducible solution.
 >
-> We appreciate your understanding and remain committed to transparency, accuracy, and responsible knowledge sharing.
+> Our ongoing research includes additional experiments, comparative analysis of successful and unsuccessful printing results, technical evaluation, and exploration of alternative procedures.
+>
+> We will share new findings and methodological improvements as they are validated. Until then, readers are advised to verify the completeness of every PDF generated using the proposed procedure.
+>
+> We appreciate your understanding and remain committed to intellectual responsibility, methodological transparency, accuracy, and responsible knowledge sharing.
 >
 > **Antonio Belisario & Natasha (ChatGPT)**
 
